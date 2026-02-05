@@ -3,3 +3,24 @@
 ################################################################################
 
 /.vs
+/WebAPIDemo/bin/Debug/net10.0/WebAPIDemo.dll
+/WebAPIDemo/bin/Debug/net10.0/WebAPIDemo.exe
+/WebAPIDemo/bin/Debug/net10.0/WebAPIDemo.pdb
+/WebAPIDemo/obj/Debug/net10.0/refint/WebAPIDemo.dll
+/WebAPIDemo/obj/Debug/net10.0/ref/WebAPIDemo.dll
+/WebAPIDemo/obj/Debug/net10.0/apphost.exe
+/WebAPIDemo/obj/Debug/net10.0/rjsmcshtml.dswa.cache.json
+/WebAPIDemo/obj/Debug/net10.0/rjsmrazor.dswa.cache.json
+/WebAPIDemo/obj/Debug/net10.0/WebAPIDemo.AssemblyInfo.cs
+/WebAPIDemo/obj/Debug/net10.0/WebAPIDemo.AssemblyInfoInputs.cache
+/WebAPIDemo/obj/Debug/net10.0/WebAPIDemo.assets.cache
+/WebAPIDemo/obj/Debug/net10.0/WebAPIDemo.csproj.FileListAbsolute.txt
+/WebAPIDemo/obj/Debug/net10.0/WebAPIDemo.dll
+/WebAPIDemo/obj/Debug/net10.0/WebAPIDemo.genruntimeconfig.cache
+/WebAPIDemo/obj/Debug/net10.0/WebAPIDemo.pdb
+*.json
+/WebAPIDemo/obj/project.assets.json
+/WebAPIDemo/obj/project.nuget.cache
+/WebAPIDemo/obj/WebAPIDemo.csproj.nuget.dgspec.json
+/WebAPIDemo/obj/WebAPIDemo.csproj.nuget.g.props
+/WebAPIDemo/obj/WebAPIDemo.csproj.nuget.g.targets
